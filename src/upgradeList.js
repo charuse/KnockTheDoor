@@ -1,0 +1,42 @@
+export const upgrades = [
+  {
+    id: "gun",
+    name: "Bandaid",
+    cps: 1,
+    baseCost: 10,
+    costMultiplier: 1.15,
+    unlockAt: 0,
+  },
+  {
+    id: "heavyGun",
+    name: "Hand Wraps",
+    cps: 5,
+    baseCost: 100,
+    costMultiplier: 1.25,
+    unlockAt: 0,
+  },
+  {
+    id: "rifle",
+    name: "Boxing Gloves",
+    cps: 10,
+    baseCost: 500,
+    costMultiplier: 1.3,
+    unlockAt: 20,
+  },
+  {
+    id: "minigun",
+    name: "Brass Knuckles",
+    cps: 25,
+    baseCost: 2000,
+    costMultiplier: 1.35,
+    unlockAt: 50,
+  },
+  {
+    id: "laser",
+    name: "Metal Hand Implants",
+    cps: 100,
+    baseCost: 10000,
+    costMultiplier: 1.4,
+    unlockAt: 100,
+  },
+];
